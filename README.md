@@ -41,51 +41,56 @@
 <summary>Favorites Movies & Shows:</summary>
 
 <a href="#" target="_blank">
-    <img src="https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.themoviedb.org/t/p/original/d6LbJZO8ruvXgOjjGRgjtdYpJS4.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://www.themoviedb.org/t/p/original/d6LbJZO8ruvXgOjjGRgjtdYpJS4.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://i.pinimg.com/originals/9a/b8/e1/9ab8e1adabc175930c6eb2fea61f8d5c.jpg" alt="Play Video" style="width: 101px;">
+    <img src="https://i.pinimg.com/originals/9a/b8/e1/9ab8e1adabc175930c6eb2fea61f8d5c.jpg" style="width: 101px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://image.tmdb.org/t/p/original/qoY7FKgWzXzVZ0Tz4A8U1Jsbhke.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://image.tmdb.org/t/p/original/qoY7FKgWzXzVZ0Tz4A8U1Jsbhke.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://m.media-amazon.com/images/M/MV5BZjdmOTE3NjItY2JkMi00YjlhLWI0M2UtZjEwZTQ4ZDBkM2I0XkEyXkFqcGc@._V1_FMjpg_UX490_.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://m.media-amazon.com/images/M/MV5BZjdmOTE3NjItY2JkMi00YjlhLWI0M2UtZjEwZTQ4ZDBkM2I0XkEyXkFqcGc@._V1_FMjpg_UX490_.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://image.tmdb.org/t/p/original/gY54trMRzlElYrL6oVdAWJK1ICL.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://image.tmdb.org/t/p/original/gY54trMRzlElYrL6oVdAWJK1ICL.jpg" style="width: 100px;">
 </a>
   
 <a href="#" target="_blank">
-    <img src="https://posterspy.com/wp-content/uploads/2018/01/DFBC815C-13BC-4BF9-826A-C7C1930EF19A.jpeg" alt="Play Video" style="width: 100px;">
+    <img src="https://posterspy.com/wp-content/uploads/2018/01/DFBC815C-13BC-4BF9-826A-C7C1930EF19A.jpeg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://image.tmdb.org/t/p/original/aPEH1ffaEAcBWkRXBBx2vgXiW1B.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://image.tmdb.org/t/p/original/aPEH1ffaEAcBWkRXBBx2vgXiW1B.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://amc-theatres-res.cloudinary.com/v1579118427/amc-cdn/production/2/movies/11400/11393/Poster/p_800x1200_AMC_12AngryMen1957_10082019.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://amc-theatres-res.cloudinary.com/v1579118427/amc-cdn/production/2/movies/11400/11393/Poster/p_800x1200_AMC_12AngryMen1957_10082019.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-  <img src="https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_FMjpg_UY3156_.jpg" alt="Play Video" style="width: 100px;">
+  <img src="https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_FMjpg_UY3156_.jpg" style="width: 100px;">
 </a>
 
  <a href="#" target="_blank">
-    <img src="https://is2-ssl.mzstatic.com/image/thumb/Video7/v4/5f/51/75/5f5175bf-5f14-39e7-9e37-30548c2d3044/source/1200x630bb.jpg" alt="Play Video" style="width: 100px;">
+    <img src="https://is2-ssl.mzstatic.com/image/thumb/Video7/v4/5f/51/75/5f5175bf-5f14-39e7-9e37-30548c2d3044/source/1200x630bb.jpg" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-  <img src="https://image.tmdb.org/t/p/original/ArX2aYf4qlZJRw9ML2HqVOobkDS.jpg" alt="Play Video" style="width: 100px;">
+  <img src="https://image.tmdb.org/t/p/original/ArX2aYf4qlZJRw9ML2HqVOobkDS.jpg" style="width: 100px;">
+</a>
+
+
+<a href="#" target="_blank">
+  <img src="https://m.media-amazon.com/images/M/MV5BYjgzNjFkMmItOGJhNi00NWM3LWJlYTUtNDExMGQ3ZTI3NjJkXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg" style="width: 100px;">
 </a>
 
 </details>
@@ -95,59 +100,59 @@
 <summary>Some Favorites Video Games (Franchise):</summary>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/870f1b327114b27e597c2b50d4b95136bc9fea71/catalog/provider/6/12/6-1-108572-52.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/870f1b327114b27e597c2b50d4b95136bc9fea71/catalog/provider/6/12/6-1-108572-52.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/84071b43988b1af408979e3de4d8a5117363323f/catalog/provider/6/3/6-1-43965-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/84071b43988b1af408979e3de4d8a5117363323f/catalog/provider/6/3/6-1-43965-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/36ea1c5283d97fe82640169d1c226e9e3253268e/catalog/provider/7/2/7-1730518517.jpg?auto=webp&fit=cover&height=300&width=200" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/36ea1c5283d97fe82640169d1c226e9e3253268e/catalog/provider/7/2/7-1730518517.jpg?auto=webp&fit=cover&height=300&width=200" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/beefc5e9fcf50e1c33071f5e00596728f633906d/catalog/provider/6/12/6-1-71799-52.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/beefc5e9fcf50e1c33071f5e00596728f633906d/catalog/provider/6/12/6-1-71799-52.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/a3076e5908e2c4193e2ad2ba936e3b1bb25881c7/catalog/provider/6/3/6-1-265780-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/a3076e5908e2c4193e2ad2ba936e3b1bb25881c7/catalog/provider/6/3/6-1-265780-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
   
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/4f98447f8e92eaeab3985d9854a2adfaeae029b3/catalog/provider/6/12/6-1-779717-52.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/4f98447f8e92eaeab3985d9854a2adfaeae029b3/catalog/provider/6/12/6-1-779717-52.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/d986b8bec5dc48b6d2f419c957ae82690916e299/catalog/provider/6/3/6-1-53868-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/d986b8bec5dc48b6d2f419c957ae82690916e299/catalog/provider/6/3/6-1-53868-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/cbbae5be5517cf05ea4a7a173c977e76b25d9224/catalog/provider/6/3/6-1-103257-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/cbbae5be5517cf05ea4a7a173c977e76b25d9224/catalog/provider/6/3/6-1-103257-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
  <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/05d61d7b6c532b6a4f699c4fd3abad01c4bcdd10/catalog/provider/6/3/6-1-103032-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/05d61d7b6c532b6a4f699c4fd3abad01c4bcdd10/catalog/provider/6/3/6-1-103032-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/a3c18f5187e5f339d883f5dcb50565a8e4712c94/catalog/provider/6/3/6-1-844837-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/a3c18f5187e5f339d883f5dcb50565a8e4712c94/catalog/provider/6/3/6-1-844837-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/681da8e3b5ba1c2dd889e5664bbe31cc484773f9/catalog/provider/6/12/6-1-63862-52.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 101px;">
+    <img src="https://www.metacritic.com/a/img/resize/681da8e3b5ba1c2dd889e5664bbe31cc484773f9/catalog/provider/6/12/6-1-63862-52.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 101px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/6906d82a3c6595f7a08118796dc081123c21c01b/catalog/provider/6/3/6-1-9818-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/6906d82a3c6595f7a08118796dc081123c21c01b/catalog/provider/6/3/6-1-9818-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/c89016d1d0110a73d4ff1d9198a37b273acced25/catalog/provider/6/3/6-1-5142-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/c89016d1d0110a73d4ff1d9198a37b273acced25/catalog/provider/6/3/6-1-5142-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 <a href="#" target="_blank">
-    <img src="https://www.metacritic.com/a/img/resize/be898c1ca42a98898f983f09f1b2be39cef01f41/catalog/provider/6/3/6-1-597897-13.jpg?auto=webp&fit=cover&height=132&width=88" alt="Play Video" style="width: 100px;">
+    <img src="https://www.metacritic.com/a/img/resize/be898c1ca42a98898f983f09f1b2be39cef01f41/catalog/provider/6/3/6-1-597897-13.jpg?auto=webp&fit=cover&height=132&width=88" style="width: 100px;">
 </a>
 
 </details>
