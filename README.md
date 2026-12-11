@@ -11,11 +11,11 @@
 | Project | Description |
 | --- | --- |
 | [<img src="https://raw.githubusercontent.com/emadadeldev/ittea/refs/heads/main/static/Images/text-rounded-logo.png" width="18"> **ITTEA**](https://github.com/emadadeldev/ittea) | A collection of Windows 10/11 software, tweaks, and installation tools. |
-| [**Eterminal**](https://github.com/emadadeldev/eterminal) | A terminal-inspired browser new-tab extension with custom commands and settings. |
-| [**ShellTube**](https://github.com/emadadeldev/ShellTube) | A simple way to download YouTube videos. |
-| [**Quran**](https://emadadeldev.github.io/Soura/) | A lightweight way to listen to Quranic Surahs. |
-| [**Dynamic Window Manager**](https://github.com/emadadeldev/dwm) | A minimal window manager setup for Void Linux. |
-| [**Batman Cave**](https://batscave.gitlab.io/) | An Arabic community and digital archive. |
+| [**Eterminal**](https://github.com/emadadeldev/eterminal) | Terminal-inspired browser new-tab extension with custom commands and settings. |
+| [**ShellTube**](https://github.com/emadadeldev/ShellTube) | Simple way to download YouTube videos. |
+| [**Quran**](https://emadadeldev.github.io/Soura/) | Lightweight way to listen to Quranic Surahs. |
+| [**Dynamic Window Manager**](https://github.com/emadadeldev/dwm) | Minimal window manager setup for Void Linux. |
+| [**Batman Cave**](https://batscave.gitlab.io/) | Arabic community |
 
 ## Languages and Tools
 
