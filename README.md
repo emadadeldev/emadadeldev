@@ -10,7 +10,7 @@
 
 | Project | Description |
 | --- | --- |
-| [<img src="https://raw.githubusercontent.com/emadadeldev/ittea/refs/heads/main/static/Images/text-rounded-logo.png" width="18"> **ITTEA**](https://github.com/emadadeldev/ittea) | A collection of Windows 10/11 software, tweaks, and installation tools. |
+| [<img src="https://raw.githubusercontent.com/emadadeldev/ittea/refs/heads/main/static/Images/text-rounded-logo.png" width="18"> **ITTEA**](https://github.com/emadadeldev/ittea) | Collection of Windows 10/11 software, tweaks, and installation tools. |
 | [**Eterminal**](https://github.com/emadadeldev/eterminal) | Terminal-inspired browser new-tab extension with custom commands and settings. |
 | [**ShellTube**](https://github.com/emadadeldev/ShellTube) | Simple way to download YouTube videos. |
 | [**Quran**](https://emadadeldev.github.io/Soura/) | Lightweight way to listen to Quranic Surahs. |
