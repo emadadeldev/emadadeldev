@@ -1,9 +1,8 @@
 <div align="center">
 
-# Hi, I'm Emad Adel
+# Emad Adel
 
-
-**Developer · Toolmaker · Community Contributor**
+**Developer · Toolmaker · Community Contributor · Localization Specialist**
 
 </div>
 
@@ -35,7 +34,7 @@
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 
-## Platforms
+## OS
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Void Linux](https://img.shields.io/badge/Void%20Linux-0078D6?style=flat-square)
